@@ -1,0 +1,1569 @@
+[
+  {
+    "id": "1927-wings",
+    "title": "Asas",
+    "originalTitle": "Wings",
+    "year": 1927,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Guerra", "Romance", "Drama"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Asas&font=playfair-display",
+    "synopsis": "Dois aviadores rivais no amor pela mesma mulher se tornam heróis nos céus da Primeira Guerra Mundial.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Wings+1927" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Wings+1927" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/wings"
+  },
+  {
+    "id": "1929-the-broadway-melody",
+    "title": "A Melodia da Broadway",
+    "originalTitle": "The Broadway Melody",
+    "year": 1929,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Musical", "Romance", "Drama"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=A+Melodia+da+Broadway&font=playfair-display",
+    "synopsis": "Duas irmãs de um número de vaudeville buscam o sucesso na Broadway enquanto disputam o amor do mesmo homem.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=The+Broadway+Melody" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=The+Broadway+Melody" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/the-broadway-melody"
+  },
+  {
+    "id": "1930-all-quiet-on-the-western-front",
+    "title": "Sem Novidade no Front",
+    "originalTitle": "All Quiet on the Western Front",
+    "year": 1930,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Guerra", "Drama"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Sem+Novidade+no+Front&font=playfair-display",
+    "synopsis": "Jovens soldados alemães idealistas descobrem o horror e a desilusão nas trincheiras da Primeira Guerra Mundial.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=All+Quiet+on+the+Western+Front+1930" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=All+Quiet+on+the+Western+Front+1930" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/all-quiet-on-the-western-front-1930"
+  },
+  {
+    "id": "1931-cimarron",
+    "title": "Cimarron",
+    "originalTitle": "Cimarron",
+    "year": 1931,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Faroeste", "Drama"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Cimarron&font=playfair-display",
+    "synopsis": "Um casal de pioneiros enfrenta décadas de mudanças na fronteira de Oklahoma após a corrida por terras de 1889.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Cimarron+1931" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Cimarron+1931" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/cimarron-1931"
+  },
+  {
+    "id": "1932-grand-hotel",
+    "title": "Grande Hotel",
+    "originalTitle": "Grand Hotel",
+    "year": 1932,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama", "Romance"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Grande+Hotel&font=playfair-display",
+    "synopsis": "As vidas de hóspedes de um luxuoso hotel em Berlim se entrelaçam em histórias de amor, ambição e desespero.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Grand+Hotel+1932" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Grand+Hotel+1932" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/grand-hotel"
+  },
+  {
+    "id": "1933-cavalcade",
+    "title": "Cavalgada",
+    "originalTitle": "Cavalcade",
+    "year": 1933,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama", "Guerra"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Cavalgada&font=playfair-display",
+    "synopsis": "Uma família britânica atravessa três décadas de triunfos e tragédias, do início do século XX à Primeira Guerra Mundial.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Cavalcade+1933" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Cavalcade+1933" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/cavalcade"
+  },
+  {
+    "id": "1934-it-happened-one-night",
+    "title": "Aconteceu Naquela Noite",
+    "originalTitle": "It Happened One Night",
+    "year": 1934,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Comédia", "Romance"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Aconteceu+Naquela+Noite&font=playfair-display",
+    "synopsis": "Uma herdeira fugitiva e um jornalista cínico se apaixonam durante uma viagem de ônibus cheia de mal-entendidos.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=It+Happened+One+Night" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=It+Happened+One+Night" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/it-happened-one-night"
+  },
+  {
+    "id": "1935-mutiny-on-the-bounty",
+    "title": "O Grande Motim",
+    "originalTitle": "Mutiny on the Bounty",
+    "year": 1935,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Aventura", "Drama", "Histórico"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=O+Grande+Motim&font=playfair-display",
+    "synopsis": "A tripulação do navio Bounty se rebela contra um capitão tirânico durante uma expedição pelos mares do Pacífico.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Mutiny+on+the+Bounty+1935" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Mutiny+on+the+Bounty+1935" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/mutiny-on-the-bounty-1935"
+  },
+  {
+    "id": "1936-the-great-ziegfeld",
+    "title": "O Grande Ziegfeld",
+    "originalTitle": "The Great Ziegfeld",
+    "year": 1936,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Musical", "Biografia", "Drama"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=O+Grande+Ziegfeld&font=playfair-display",
+    "synopsis": "A trajetória do lendário produtor Florenz Ziegfeld e seus deslumbrantes espetáculos da Broadway.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=The+Great+Ziegfeld" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=The+Great+Ziegfeld" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/the-great-ziegfeld"
+  },
+  {
+    "id": "1937-the-life-of-emile-zola",
+    "title": "A Vida de Emile Zola",
+    "originalTitle": "The Life of Emile Zola",
+    "year": 1937,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Biografia", "Drama"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=A+Vida+de+Emile+Zola&font=playfair-display",
+    "synopsis": "O escritor francês Émile Zola arrisca sua carreira para defender um oficial judeu injustamente condenado no Caso Dreyfus.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=The+Life+of+Emile+Zola" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=The+Life+of+Emile+Zola" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/the-life-of-emile-zola"
+  },
+  {
+    "id": "1938-you-cant-take-it-with-you",
+    "title": "Do Mundo Nada Se Leva",
+    "originalTitle": "You Can't Take It with You",
+    "year": 1938,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Comédia", "Romance"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Do+Mundo+Nada+Se+Leva&font=playfair-display",
+    "synopsis": "Uma família excêntrica e despreocupada com dinheiro choca-se com os valores rígidos da família tradicionalista de um pretendente.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=You+Cant+Take+It+with+You" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=You+Cant+Take+It+with+You" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/you-cant-take-it-with-you"
+  },
+  {
+    "id": "1939-gone-with-the-wind",
+    "title": "E o Vento Levou",
+    "originalTitle": "Gone with the Wind",
+    "year": 1939,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama", "Romance"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=E+o+Vento+Levou&font=playfair-display",
+    "synopsis": "Durante a Guerra Civil americana, Scarlett O'Hara luta para manter sua fazenda e seu orgulho em meio ao colapso do Sul.",
+    "streaming": [
+      { "provider": "Max", "url": "https://play.max.com/search?q=E%20o%20Vento%20Levou" },
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Gone+with+the+Wind" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/gone-with-the-wind"
+  },
+  {
+    "id": "1940-rebecca",
+    "title": "Rebecca, a Mulher Inesquecível",
+    "originalTitle": "Rebecca",
+    "year": 1940,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Suspense", "Romance", "Drama"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Rebecca&font=playfair-display",
+    "synopsis": "A nova esposa de um viúvo rico é assombrada pela presença da falecida primeira mulher dele numa mansão sombria.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Rebecca+1940" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Rebecca+1940" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/rebecca-1940"
+  },
+  {
+    "id": "1941-how-green-was-my-valley",
+    "title": "Como Era Verde Meu Vale",
+    "originalTitle": "How Green Was My Valley",
+    "year": 1941,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Como+Era+Verde+Meu+Vale&font=playfair-display",
+    "synopsis": "Uma família de mineiros de carvão em uma vila galesa enfrenta mudanças dolorosas ao longo de gerações.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=How+Green+Was+My+Valley" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=How+Green+Was+My+Valley" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/how-green-was-my-valley"
+  },
+  {
+    "id": "1942-mrs-miniver",
+    "title": "A Sra. Miniver",
+    "originalTitle": "Mrs. Miniver",
+    "year": 1942,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama", "Guerra"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=A+Sra+Miniver&font=playfair-display",
+    "synopsis": "Uma família inglesa comum enfrenta com coragem os horrores da Segunda Guerra Mundial em sua própria vila.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Mrs+Miniver" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Mrs+Miniver" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/mrs-miniver"
+  },
+  {
+    "id": "1943-casablanca",
+    "title": "Casablanca",
+    "originalTitle": "Casablanca",
+    "year": 1943,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama", "Romance", "Guerra"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Casablanca&font=playfair-display",
+    "synopsis": "Um dono de bar cínico em Casablanca precisa escolher entre seu próprio bem-estar e o de um antigo amor durante a Segunda Guerra.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Casablanca" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Casablanca" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/casablanca"
+  },
+  {
+    "id": "1944-going-my-way",
+    "title": "Vencer ou Sucumbir",
+    "originalTitle": "Going My Way",
+    "year": 1944,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Comédia", "Drama", "Musical"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Vencer+ou+Sucumbir&font=playfair-display",
+    "synopsis": "Um padre jovem e descontraído usa métodos pouco ortodoxos para revitalizar uma paróquia pobre de Nova York.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Going+My+Way" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Going+My+Way" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/going-my-way"
+  },
+  {
+    "id": "1945-the-lost-weekend",
+    "title": "Farrapo Humano",
+    "originalTitle": "The Lost Weekend",
+    "year": 1945,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Farrapo+Humano&font=playfair-display",
+    "synopsis": "Um escritor alcoólatra mergulha em um fim de semana autodestrutivo enquanto luta contra seus próprios demônios.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=The+Lost+Weekend" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=The+Lost+Weekend" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/the-lost-weekend"
+  },
+  {
+    "id": "1946-the-best-years-of-our-lives",
+    "title": "Os Melhores Anos de Nossas Vidas",
+    "originalTitle": "The Best Years of Our Lives",
+    "year": 1946,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama", "Guerra"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Os+Melhores+Anos+de+Nossas+Vidas&font=playfair-display",
+    "synopsis": "Três veteranos da Segunda Guerra Mundial retornam para casa e enfrentam dificuldades para se readaptar à vida civil.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=The+Best+Years+of+Our+Lives" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=The+Best+Years+of+Our+Lives" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/the-best-years-of-our-lives"
+  },
+  {
+    "id": "1947-gentlemans-agreement",
+    "title": "A Barreira Invisível",
+    "originalTitle": "Gentleman's Agreement",
+    "year": 1947,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=A+Barreira+Invisivel&font=playfair-display",
+    "synopsis": "Um jornalista finge ser judeu para investigar e expor o antissemitismo velado da sociedade americana.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Gentlemans+Agreement" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Gentlemans+Agreement" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/gentlemans-agreement"
+  },
+  {
+    "id": "1948-hamlet",
+    "title": "Hamlet",
+    "originalTitle": "Hamlet",
+    "year": 1948,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Hamlet+1948&font=playfair-display",
+    "synopsis": "O príncipe da Dinamarca busca vingança contra o tio que assassinou seu pai e usurpou o trono.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Hamlet+1948" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Hamlet+1948" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/hamlet-1948"
+  },
+  {
+    "id": "1949-all-the-kings-men",
+    "title": "O Todo-Poderoso",
+    "originalTitle": "All the King's Men",
+    "year": 1949,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=O+Todo-Poderoso&font=playfair-display",
+    "synopsis": "Um político idealista se transforma em um governador corrupto e autoritário em sua ascensão ao poder.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=All+the+Kings+Men+1949" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=All+the+Kings+Men+1949" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/all-the-kings-men-1949"
+  },
+  {
+    "id": "1950-all-about-eve",
+    "title": "A Malvada",
+    "originalTitle": "All About Eve",
+    "year": 1950,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=A+Malvada&font=playfair-display",
+    "synopsis": "Uma jovem fã se infiltra na vida de uma atriz de teatro consagrada com planos ambiciosos e nada inocentes.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=All+About+Eve" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=All+About+Eve" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/all-about-eve"
+  },
+  {
+    "id": "1951-an-american-in-paris",
+    "title": "Um Americano em Paris",
+    "originalTitle": "An American in Paris",
+    "year": 1951,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Musical", "Romance"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Um+Americano+em+Paris&font=playfair-display",
+    "synopsis": "Um pintor americano expatriado em Paris se apaixona por uma jovem francesa já comprometida com outro homem.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=An+American+in+Paris" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=An+American+in+Paris" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/an-american-in-paris"
+  },
+  {
+    "id": "1952-the-greatest-show-on-earth",
+    "title": "O Maior Espetáculo da Terra",
+    "originalTitle": "The Greatest Show on Earth",
+    "year": 1952,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama", "Romance"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=O+Maior+Espetaculo+da+Terra&font=playfair-display",
+    "synopsis": "Bastidores, rivalidades e romances agitam um circo itinerante sob a liderança de um gerente determinado a manter o show de pé.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=The+Greatest+Show+on+Earth" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=The+Greatest+Show+on+Earth" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/the-greatest-show-on-earth"
+  },
+  {
+    "id": "1953-from-here-to-eternity",
+    "title": "A Um Passo da Eternidade",
+    "originalTitle": "From Here to Eternity",
+    "year": 1953,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama", "Romance", "Guerra"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=A+Um+Passo+da+Eternidade&font=playfair-display",
+    "synopsis": "Soldados americanos no Havaí vivem paixões e conflitos pessoais nos meses que antecedem o ataque a Pearl Harbor.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=From+Here+to+Eternity" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=From+Here+to+Eternity" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/from-here-to-eternity"
+  },
+  {
+    "id": "1954-on-the-waterfront",
+    "title": "Sindicato de Ladrões",
+    "originalTitle": "On the Waterfront",
+    "year": 1954,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama", "Crime"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Sindicato+de+Ladroes&font=playfair-display",
+    "synopsis": "Um ex-boxeador enfrenta a corrupção sindical nos docas de Nova York, arriscando tudo para fazer o certo.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=On+the+Waterfront" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=On+the+Waterfront" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/on-the-waterfront"
+  },
+  {
+    "id": "1955-marty",
+    "title": "Marty",
+    "originalTitle": "Marty",
+    "year": 1955,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama", "Romance"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Marty&font=playfair-display",
+    "synopsis": "Um açougueiro solitário de Nova York encontra inesperadamente uma conexão genuína com uma professora tímida.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Marty+1955" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Marty+1955" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/marty"
+  },
+  {
+    "id": "1956-around-the-world-in-80-days",
+    "title": "A Volta ao Mundo em 80 Dias",
+    "originalTitle": "Around the World in 80 Days",
+    "year": 1956,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Aventura", "Comédia"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=A+Volta+ao+Mundo+em+80+Dias&font=playfair-display",
+    "synopsis": "Um cavalheiro inglês aposta que consegue dar a volta ao mundo em apenas oitenta dias e parte em uma jornada repleta de peripécias.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Around+the+World+in+80+Days+1956" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Around+the+World+in+80+Days+1956" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/around-the-world-in-80-days-1956"
+  },
+  {
+    "id": "1957-the-bridge-on-the-river-kwai",
+    "title": "A Ponte do Rio Kwai",
+    "originalTitle": "The Bridge on the River Kwai",
+    "year": 1957,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Guerra", "Drama", "Aventura"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=A+Ponte+do+Rio+Kwai&font=playfair-display",
+    "synopsis": "Prisioneiros britânicos são forçados a construir uma ponte ferroviária para seus captores japoneses durante a Segunda Guerra Mundial.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=The+Bridge+on+the+River+Kwai" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=The+Bridge+on+the+River+Kwai" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/the-bridge-on-the-river-kwai"
+  },
+  {
+    "id": "1958-gigi",
+    "title": "Gigi",
+    "originalTitle": "Gigi",
+    "year": 1958,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Musical", "Romance", "Comédia"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Gigi&font=playfair-display",
+    "synopsis": "Na Paris da Belle Époque, uma jovem educada para ser cortesã descobre que quer muito mais do que essa vida lhe reserva.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Gigi+1958" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Gigi+1958" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/gigi-1958"
+  },
+  {
+    "id": "1959-ben-hur",
+    "title": "Ben-Hur",
+    "originalTitle": "Ben-Hur",
+    "year": 1959,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama", "Aventura", "Histórico"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Ben-Hur&font=playfair-display",
+    "synopsis": "Um príncipe judeu traído por um amigo de infância romano busca vingança em uma épica jornada de fé e redenção.",
+    "streaming": [
+      { "provider": "Max", "url": "https://play.max.com/search?q=Ben-Hur" },
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Ben-Hur" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/ben-hur"
+  },
+  {
+    "id": "1960-the-apartment",
+    "title": "Se Meu Apartamento Falasse",
+    "originalTitle": "The Apartment",
+    "year": 1960,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Comédia", "Romance", "Drama"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Se+Meu+Apartamento+Falasse&font=playfair-display",
+    "synopsis": "Um funcionário de escritório empresta seu apartamento para os casos extraconjugais de seus chefes, até se apaixonar pela amante de um deles.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=The+Apartment+1960" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=The+Apartment+1960" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/the-apartment"
+  },
+  {
+    "id": "1961-west-side-story",
+    "title": "Amor, Sublime Amor",
+    "originalTitle": "West Side Story",
+    "year": 1961,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Musical", "Romance", "Drama"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Amor+Sublime+Amor&font=playfair-display",
+    "synopsis": "Em Nova York, o amor entre jovens de gangues rivais reencena a tragédia de Romeu e Julieta ao som de números musicais marcantes.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=West+Side+Story+1961" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=West+Side+Story+1961" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/west-side-story-1961"
+  },
+  {
+    "id": "1962-lawrence-of-arabia",
+    "title": "Lawrence da Arábia",
+    "originalTitle": "Lawrence of Arabia",
+    "year": 1962,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Aventura", "Biografia", "Guerra"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Lawrence+da+Arabia&font=playfair-display",
+    "synopsis": "A saga do oficial britânico T.E. Lawrence e seu papel na revolta árabe contra o Império Otomano durante a Primeira Guerra.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Lawrence+of+Arabia" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Lawrence+of+Arabia" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/lawrence-of-arabia"
+  },
+  {
+    "id": "1963-tom-jones",
+    "title": "Tom Jones, o Sedutor",
+    "originalTitle": "Tom Jones",
+    "year": 1963,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Comédia", "Romance", "Aventura"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Tom+Jones&font=playfair-display",
+    "synopsis": "As aventuras amorosas e picarescas de um jovem bem-humorado de origem misteriosa na Inglaterra do século XVIII.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Tom+Jones+1963" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Tom+Jones+1963" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/tom-jones-1963"
+  },
+  {
+    "id": "1964-my-fair-lady",
+    "title": "Minha Bela Dama",
+    "originalTitle": "My Fair Lady",
+    "year": 1964,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Musical", "Romance", "Comédia"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Minha+Bela+Dama&font=playfair-display",
+    "synopsis": "Um professor de fonética aposta que pode transformar uma florista de rua em uma dama da alta sociedade londrina.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=My+Fair+Lady" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=My+Fair+Lady" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/my-fair-lady"
+  },
+  {
+    "id": "1965-the-sound-of-music",
+    "title": "A Noviça Rebelde",
+    "originalTitle": "The Sound of Music",
+    "year": 1965,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Musical", "Drama", "Família"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=A+Novica+Rebelde&font=playfair-display",
+    "synopsis": "Uma noviça alegre se torna preceptora dos sete filhos de um capitão viúvo e enfrenta a ascensão nazista na Áustria.",
+    "streaming": [
+      { "provider": "Disney+", "url": "https://www.disneyplus.com/search?q=The+Sound+of+Music" },
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=The+Sound+of+Music" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/the-sound-of-music"
+  },
+  {
+    "id": "1966-a-man-for-all-seasons",
+    "title": "Um Homem para Todas as Horas",
+    "originalTitle": "A Man for All Seasons",
+    "year": 1966,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama", "Biografia", "Histórico"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Um+Homem+para+Todas+as+Horas&font=playfair-display",
+    "synopsis": "Sir Thomas More arrisca a própria vida ao se recusar a apoiar o divórcio do rei Henrique VIII por motivos de consciência.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=A+Man+for+All+Seasons" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=A+Man+for+All+Seasons" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/a-man-for-all-seasons"
+  },
+  {
+    "id": "1967-in-the-heat-of-the-night",
+    "title": "No Calor da Noite",
+    "originalTitle": "In the Heat of the Night",
+    "year": 1967,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Suspense", "Drama", "Crime"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=No+Calor+da+Noite&font=playfair-display",
+    "synopsis": "Um detetive negro de Filadélfia se junta a um xerife racista do Mississippi para resolver um assassinato brutal.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=In+the+Heat+of+the+Night" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=In+the+Heat+of+the+Night" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/in-the-heat-of-the-night"
+  },
+  {
+    "id": "1968-oliver",
+    "title": "Oliver!",
+    "originalTitle": "Oliver!",
+    "year": 1968,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Musical", "Drama"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Oliver&font=playfair-display",
+    "synopsis": "Um órfão foge de um orfanato cruel e vai parar nas ruas de Londres, onde é acolhido por uma gangue de jovens pickpockets.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Oliver+1968" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Oliver+1968" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/oliver-1968"
+  },
+  {
+    "id": "1969-midnight-cowboy",
+    "title": "Perdidos na Noite",
+    "originalTitle": "Midnight Cowboy",
+    "year": 1969,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Perdidos+na+Noite&font=playfair-display",
+    "synopsis": "Um caubói ingênuo do Texas tenta a vida como acompanhante em Nova York e forma uma amizade improvável com um vigarista doente.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Midnight+Cowboy" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Midnight+Cowboy" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/midnight-cowboy"
+  },
+  {
+    "id": "1970-patton",
+    "title": "Patton, Rebelde ou Herói",
+    "originalTitle": "Patton",
+    "year": 1970,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Guerra", "Biografia", "Drama"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Patton&font=playfair-display",
+    "synopsis": "O retrato do general George S. Patton, brilhante e controverso, durante suas campanhas na Segunda Guerra Mundial.",
+    "streaming": [
+      { "provider": "Disney+", "url": "https://www.disneyplus.com/search?q=Patton" },
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Patton" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/patton"
+  },
+  {
+    "id": "1971-the-french-connection",
+    "title": "Operação França",
+    "originalTitle": "The French Connection",
+    "year": 1971,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Crime", "Suspense", "Ação"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Operacao+Franca&font=playfair-display",
+    "synopsis": "Dois detetives obstinados de Nova York perseguem uma rede de contrabando internacional de heroína.",
+    "streaming": [
+      { "provider": "Disney+", "url": "https://www.disneyplus.com/search?q=The+French+Connection" },
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=The+French+Connection" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/the-french-connection"
+  },
+  {
+    "id": "1972-the-godfather",
+    "title": "O Poderoso Chefão",
+    "originalTitle": "The Godfather",
+    "year": 1972,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama", "Crime"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=O+Poderoso+Chefao&font=playfair-display",
+    "synopsis": "O patriarca de uma família mafiosa de Nova York transfere gradualmente o controle do império criminoso ao filho relutante.",
+    "streaming": [
+      { "provider": "Paramount+", "url": "https://www.paramountplus.com/search/?q=O%20Poderoso%20Chefao" },
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=The+Godfather" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/the-godfather"
+  },
+  {
+    "id": "1973-the-sting",
+    "title": "Golpe de Mestre",
+    "originalTitle": "The Sting",
+    "year": 1973,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Crime", "Comédia", "Drama"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Golpe+de+Mestre&font=playfair-display",
+    "synopsis": "Dois vigaristas arquitetam um elaborado golpe para vingar a morte de um amigo, enganando um poderoso chefão do crime.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=The+Sting+1973" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=The+Sting+1973" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/the-sting"
+  },
+  {
+    "id": "1974-the-godfather-part-ii",
+    "title": "O Poderoso Chefão II",
+    "originalTitle": "The Godfather Part II",
+    "year": 1974,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama", "Crime"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=O+Poderoso+Chefao+II&font=playfair-display",
+    "synopsis": "A ascensão de Michael Corleone como novo chefão é intercalada com a história de origem de seu pai, Vito, décadas antes.",
+    "streaming": [
+      { "provider": "Paramount+", "url": "https://www.paramountplus.com/search/?q=O%20Poderoso%20Chefao%20II" },
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=The+Godfather+Part+II" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/the-godfather-part-ii"
+  },
+  {
+    "id": "1975-one-flew-over-the-cuckoos-nest",
+    "title": "Um Estranho no Ninho",
+    "originalTitle": "One Flew Over the Cuckoo's Nest",
+    "year": 1975,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Um+Estranho+no+Ninho&font=playfair-display",
+    "synopsis": "Um criminoso finge insanidade para cumprir pena em um hospital psiquiátrico e desafia a rígida enfermeira-chefe.",
+    "streaming": [
+      { "provider": "Max", "url": "https://play.max.com/search?q=Um%20Estranho%20no%20Ninho" },
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=One+Flew+Over+the+Cuckoos+Nest" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/one-flew-over-the-cuckoos-nest"
+  },
+  {
+    "id": "1976-rocky",
+    "title": "Rocky, um Lutador",
+    "originalTitle": "Rocky",
+    "year": 1976,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama", "Esporte"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Rocky&font=playfair-display",
+    "synopsis": "Um boxeador amador da Filadélfia ganha a chance de sua vida ao enfrentar o campeão mundial dos pesos-pesados.",
+    "streaming": [
+      { "provider": "Netflix", "url": "https://www.netflix.com/search?q=Rocky" },
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Rocky" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/rocky"
+  },
+  {
+    "id": "1977-annie-hall",
+    "title": "Noivo Neurótico, Noiva Nervosa",
+    "originalTitle": "Annie Hall",
+    "year": 1977,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Comédia", "Romance"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Annie+Hall&font=playfair-display",
+    "synopsis": "Um comediante neurótico nova-iorquino relembra, com humor e melancolia, o relacionamento com a cantora Annie Hall.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Annie+Hall" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Annie+Hall" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/annie-hall"
+  },
+  {
+    "id": "1978-the-deer-hunter",
+    "title": "O Franco Atirador",
+    "originalTitle": "The Deer Hunter",
+    "year": 1978,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama", "Guerra"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=O+Franco+Atirador&font=playfair-display",
+    "synopsis": "Três amigos operários de uma cidade siderúrgica têm suas vidas transformadas para sempre pela Guerra do Vietnã.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=The+Deer+Hunter" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=The+Deer+Hunter" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/the-deer-hunter"
+  },
+  {
+    "id": "1979-kramer-vs-kramer",
+    "title": "Kramer vs. Kramer",
+    "originalTitle": "Kramer vs. Kramer",
+    "year": 1979,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Kramer+vs+Kramer&font=playfair-display",
+    "synopsis": "Um pai aprende a criar o filho sozinho após a esposa ir embora, até uma amarga disputa de guarda colocar tudo em xeque.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Kramer+vs+Kramer" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Kramer+vs+Kramer" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/kramer-vs-kramer"
+  },
+  {
+    "id": "1980-ordinary-people",
+    "title": "Gente como a Gente",
+    "originalTitle": "Ordinary People",
+    "year": 1980,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Gente+como+a+Gente&font=playfair-display",
+    "synopsis": "Uma família aparentemente perfeita desmorona sob o peso da culpa e do luto após a morte de um dos filhos.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Ordinary+People" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Ordinary+People" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/ordinary-people"
+  },
+  {
+    "id": "1981-chariots-of-fire",
+    "title": "Carruagens de Fogo",
+    "originalTitle": "Chariots of Fire",
+    "year": 1981,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama", "Esporte", "Biografia"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Carruagens+de+Fogo&font=playfair-display",
+    "synopsis": "Dois corredores britânicos, um judeu e um cristão devoto, competem nas Olimpíadas de Paris de 1924 por motivos muito diferentes.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Chariots+of+Fire" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Chariots+of+Fire" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/chariots-of-fire"
+  },
+  {
+    "id": "1982-gandhi",
+    "title": "Gandhi",
+    "originalTitle": "Gandhi",
+    "year": 1982,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Biografia", "Drama", "Histórico"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Gandhi&font=playfair-display",
+    "synopsis": "A trajetória de Mahatma Gandhi na luta não violenta pela independência da Índia do domínio britânico.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Gandhi+1982" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Gandhi+1982" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/gandhi"
+  },
+  {
+    "id": "1983-terms-of-endearment",
+    "title": "Laços de Ternura",
+    "originalTitle": "Terms of Endearment",
+    "year": 1983,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama", "Comédia"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Lacos+de+Ternura&font=playfair-display",
+    "synopsis": "O complexo relacionamento entre uma mãe superprotetora e sua filha é posto à prova ao longo de décadas de altos e baixos.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Terms+of+Endearment" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Terms+of+Endearment" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/terms-of-endearment"
+  },
+  {
+    "id": "1984-amadeus",
+    "title": "Amadeus",
+    "originalTitle": "Amadeus",
+    "year": 1984,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama", "Biografia", "Musical"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Amadeus&font=playfair-display",
+    "synopsis": "O compositor Antonio Salieri é consumido pela inveja diante do talento avassalador do jovem Wolfgang Amadeus Mozart.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Amadeus" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Amadeus" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/amadeus"
+  },
+  {
+    "id": "1985-out-of-africa",
+    "title": "Entre Dois Amores",
+    "originalTitle": "Out of Africa",
+    "year": 1985,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama", "Romance", "Biografia"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Entre+Dois+Amores&font=playfair-display",
+    "synopsis": "Uma escritora dinamarquesa administra uma fazenda de café no Quênia e vive um intenso romance com um caçador aventureiro.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Out+of+Africa" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Out+of+Africa" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/out-of-africa"
+  },
+  {
+    "id": "1986-platoon",
+    "title": "Platoon",
+    "originalTitle": "Platoon",
+    "year": 1986,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Guerra", "Drama"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Platoon&font=playfair-display",
+    "synopsis": "Um jovem soldado americano recém-chegado ao Vietnã é dividido entre dois sargentos com visões opostas sobre a guerra.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Platoon" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Platoon" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/platoon"
+  },
+  {
+    "id": "1987-the-last-emperor",
+    "title": "O Último Imperador",
+    "originalTitle": "The Last Emperor",
+    "year": 1987,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Biografia", "Drama", "Histórico"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=O+Ultimo+Imperador&font=playfair-display",
+    "synopsis": "A extraordinária vida de Pu Yi, que se tornou imperador da China ainda criança e testemunhou a queda do império.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=The+Last+Emperor" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=The+Last+Emperor" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/the-last-emperor"
+  },
+  {
+    "id": "1988-rain-man",
+    "title": "Rain Man",
+    "originalTitle": "Rain Man",
+    "year": 1988,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Rain+Man&font=playfair-display",
+    "synopsis": "Um jovem executivo egoísta descobre ter um irmão autista savant e embarca com ele em uma viagem que muda sua vida.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Rain+Man" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Rain+Man" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/rain-man"
+  },
+  {
+    "id": "1989-driving-miss-daisy",
+    "title": "Conduzindo Miss Daisy",
+    "originalTitle": "Driving Miss Daisy",
+    "year": 1989,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama", "Comédia"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Conduzindo+Miss+Daisy&font=playfair-display",
+    "synopsis": "Uma viúva judia idosa e seu motorista negro contratado desenvolvem uma amizade improvável ao longo de 25 anos no Sul dos EUA.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Driving+Miss+Daisy" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Driving+Miss+Daisy" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/driving-miss-daisy"
+  },
+  {
+    "id": "1990-dances-with-wolves",
+    "title": "Dança com Lobos",
+    "originalTitle": "Dances with Wolves",
+    "year": 1990,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama", "Aventura", "Faroeste"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Danca+com+Lobos&font=playfair-display",
+    "synopsis": "Um tenente da Guerra Civil é enviado a um posto isolado e passa a viver entre os Sioux, adotando seus costumes.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Dances+with+Wolves" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Dances+with+Wolves" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/dances-with-wolves"
+  },
+  {
+    "id": "1991-the-silence-of-the-lambs",
+    "title": "O Silêncio dos Inocentes",
+    "originalTitle": "The Silence of the Lambs",
+    "year": 1991,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Suspense", "Terror", "Crime"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=O+Silencio+dos+Inocentes&font=playfair-display",
+    "synopsis": "Uma jovem agente do FBI busca a ajuda do brilhante e perigoso Dr. Hannibal Lecter para capturar um serial killer.",
+    "streaming": [
+      { "provider": "Netflix", "url": "https://www.netflix.com/search?q=O%20Silencio%20dos%20Inocentes" },
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=The+Silence+of+the+Lambs" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/the-silence-of-the-lambs"
+  },
+  {
+    "id": "1992-unforgiven",
+    "title": "Os Imperdoáveis",
+    "originalTitle": "Unforgiven",
+    "year": 1992,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Faroeste", "Drama"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Os+Imperdoaveis&font=playfair-display",
+    "synopsis": "Um pistoleiro aposentado e violento aceita um último trabalho para vingar uma prostituta desfigurada.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Unforgiven" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Unforgiven" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/unforgiven"
+  },
+  {
+    "id": "1993-schindlers-list",
+    "title": "A Lista de Schindler",
+    "originalTitle": "Schindler's List",
+    "year": 1993,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama", "Biografia", "Guerra"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=A+Lista+de+Schindler&font=playfair-display",
+    "synopsis": "Um empresário alemão salva mais de mil judeus do Holocausto empregando-os em sua fábrica durante a Segunda Guerra.",
+    "streaming": [
+      { "provider": "Netflix", "url": "https://www.netflix.com/search?q=A%20Lista%20de%20Schindler" },
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Schindlers+List" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/schindlers-list"
+  },
+  {
+    "id": "1994-forrest-gump",
+    "title": "Forrest Gump - O Contador de Histórias",
+    "originalTitle": "Forrest Gump",
+    "year": 1994,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama", "Romance"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Forrest+Gump&font=playfair-display",
+    "synopsis": "Um homem de bom coração e QI abaixo da média atravessa, quase sem querer, os grandes eventos da história americana.",
+    "streaming": [
+      { "provider": "Netflix", "url": "https://www.netflix.com/search?q=Forrest%20Gump" },
+      { "provider": "Paramount+", "url": "https://www.paramountplus.com/search/?q=Forrest%20Gump" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/forrest-gump"
+  },
+  {
+    "id": "1995-braveheart",
+    "title": "Coração Valente",
+    "originalTitle": "Braveheart",
+    "year": 1995,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama", "Ação", "Guerra"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Coracao+Valente&font=playfair-display",
+    "synopsis": "William Wallace lidera a rebelião escocesa contra a opressão inglesa no século XIII.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Braveheart" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Braveheart" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/braveheart"
+  },
+  {
+    "id": "1996-the-english-patient",
+    "title": "O Paciente Inglês",
+    "originalTitle": "The English Patient",
+    "year": 1996,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama", "Romance", "Guerra"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=O+Paciente+Ingles&font=playfair-display",
+    "synopsis": "Uma enfermeira cuida de um paciente gravemente queimado que relembra seu apaixonante e trágico romance no deserto do Saara.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=The+English+Patient" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=The+English+Patient" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/the-english-patient"
+  },
+  {
+    "id": "1997-titanic",
+    "title": "Titanic",
+    "originalTitle": "Titanic",
+    "year": 1997,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama", "Romance"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Titanic&font=playfair-display",
+    "synopsis": "Um artista pobre e uma herdeira se apaixonam a bordo do transatlântico mais famoso da história, em sua viagem fatal.",
+    "streaming": [
+      { "provider": "Paramount+", "url": "https://www.paramountplus.com/search/?q=Titanic" },
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Titanic" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/titanic"
+  },
+  {
+    "id": "1998-shakespeare-in-love",
+    "title": "Shakespeare Apaixonado",
+    "originalTitle": "Shakespeare in Love",
+    "year": 1998,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Comédia", "Romance", "Drama"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Shakespeare+Apaixonado&font=playfair-display",
+    "synopsis": "Um jovem William Shakespeare, com bloqueio criativo, encontra inspiração e amor em uma aristocrata disfarçada de ator.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Shakespeare+in+Love" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Shakespeare+in+Love" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/shakespeare-in-love"
+  },
+  {
+    "id": "1999-american-beauty",
+    "title": "Beleza Americana",
+    "originalTitle": "American Beauty",
+    "year": 1999,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Beleza+Americana&font=playfair-display",
+    "synopsis": "Um homem em crise de meia-idade decide se libertar das convenções sufocantes de sua vida suburbana.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=American+Beauty" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=American+Beauty" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/american-beauty"
+  },
+  {
+    "id": "2000-gladiator",
+    "title": "Gladiador",
+    "originalTitle": "Gladiator",
+    "year": 2000,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Ação", "Drama", "Histórico"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Gladiador&font=playfair-display",
+    "synopsis": "Um general romano traído é reduzido à escravidão e retorna como gladiador para vingar sua família.",
+    "streaming": [
+      { "provider": "Paramount+", "url": "https://www.paramountplus.com/search/?q=Gladiador" },
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Gladiator" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/gladiator"
+  },
+  {
+    "id": "2001-a-beautiful-mind",
+    "title": "Uma Mente Brilhante",
+    "originalTitle": "A Beautiful Mind",
+    "year": 2001,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama", "Biografia"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Uma+Mente+Brilhante&font=playfair-display",
+    "synopsis": "O matemático John Nash luta contra a esquizofrenia enquanto revoluciona a teoria dos jogos.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=A+Beautiful+Mind" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=A+Beautiful+Mind" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/a-beautiful-mind"
+  },
+  {
+    "id": "2002-chicago",
+    "title": "Chicago",
+    "originalTitle": "Chicago",
+    "year": 2002,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Musical", "Comédia", "Crime"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Chicago&font=playfair-display",
+    "synopsis": "Duas assassinas rivais disputam fama e atenção da imprensa na cadeia feminina da Chicago dos anos 1920.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Chicago" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Chicago" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/chicago"
+  },
+  {
+    "id": "2003-the-lord-of-the-rings-the-return-of-the-king",
+    "title": "O Senhor dos Anéis: O Retorno do Rei",
+    "originalTitle": "The Lord of the Rings: The Return of the King",
+    "year": 2003,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Fantasia", "Aventura"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=O+Retorno+do+Rei&font=playfair-display",
+    "synopsis": "Enquanto Frodo se aproxima da Montanha da Perdição, os exércitos da Terra-média travam a batalha final contra Sauron.",
+    "streaming": [
+      { "provider": "Max", "url": "https://play.max.com/search?q=O%20Senhor%20dos%20Aneis%20O%20Retorno%20do%20Rei" },
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=The+Lord+of+the+Rings+Return+of+the+King" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/the-lord-of-the-rings-the-return-of-the-king"
+  },
+  {
+    "id": "2004-million-dollar-baby",
+    "title": "Menina de Ouro",
+    "originalTitle": "Million Dollar Baby",
+    "year": 2004,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama", "Esporte"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Menina+de+Ouro&font=playfair-display",
+    "synopsis": "Um treinador de boxe veterano relutante forma uma parceria transformadora com uma lutadora determinada e talentosa.",
+    "streaming": [
+      { "provider": "Max", "url": "https://play.max.com/search?q=Menina%20de%20Ouro" },
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Million+Dollar+Baby" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/million-dollar-baby"
+  },
+  {
+    "id": "2005-crash",
+    "title": "Crash - No Limite",
+    "originalTitle": "Crash",
+    "year": 2005,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama", "Crime"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Crash+No+Limite&font=playfair-display",
+    "synopsis": "As vidas de moradores de Los Angeles de diferentes raças e classes sociais colidem em 36 horas de tensão e preconceito.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Crash+2005" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Crash+2005" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/crash-2005"
+  },
+  {
+    "id": "2006-the-departed",
+    "title": "Os Infiltrados",
+    "originalTitle": "The Departed",
+    "year": 2006,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama", "Crime", "Suspense"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Os+Infiltrados&font=playfair-display",
+    "synopsis": "Um policial infiltra a máfia de Boston enquanto um homem da máfia se infiltra na polícia, num jogo de gato e rato.",
+    "streaming": [
+      { "provider": "Max", "url": "https://play.max.com/search?q=Os%20Infiltrados" },
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=The+Departed" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/the-departed"
+  },
+  {
+    "id": "2007-no-country-for-old-men",
+    "title": "Onde os Fracos Não Têm Vez",
+    "originalTitle": "No Country for Old Men",
+    "year": 2007,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Suspense", "Crime", "Drama"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Onde+os+Fracos+Nao+Tem+Vez&font=playfair-display",
+    "synopsis": "Um caçador encontra uma fortuna em dinheiro no deserto do Texas e se torna presa de um assassino implacável.",
+    "streaming": [
+      { "provider": "Paramount+", "url": "https://www.paramountplus.com/search/?q=Onde%20os%20Fracos%20Nao%20Tem%20Vez" },
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=No+Country+for+Old+Men" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/no-country-for-old-men"
+  },
+  {
+    "id": "2008-slumdog-millionaire",
+    "title": "Quem Quer Ser um Milionário?",
+    "originalTitle": "Slumdog Millionaire",
+    "year": 2008,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama", "Romance"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Slumdog+Millionaire&font=playfair-display",
+    "synopsis": "Um jovem órfão das favelas de Mumbai surpreende a todos ao chegar perto de ganhar o maior prêmio de um game show.",
+    "streaming": [
+      { "provider": "Netflix", "url": "https://www.netflix.com/search?q=Quem%20Quer%20Ser%20um%20Milionario" },
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Slumdog+Millionaire" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/slumdog-millionaire"
+  },
+  {
+    "id": "2009-the-hurt-locker",
+    "title": "Guerra ao Terror",
+    "originalTitle": "The Hurt Locker",
+    "year": 2009,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Guerra", "Suspense", "Drama"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Guerra+ao+Terror&font=playfair-display",
+    "synopsis": "Uma equipe de desativação de bombas do exército americano enfrenta o estresse extremo e o perigo constante durante a Guerra do Iraque.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=The+Hurt+Locker" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=The+Hurt+Locker" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/the-hurt-locker"
+  },
+  {
+    "id": "2010-the-kings-speech",
+    "title": "O Discurso do Rei",
+    "originalTitle": "The King's Speech",
+    "year": 2010,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama", "Biografia", "Histórico"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=O+Discurso+do+Rei&font=playfair-display",
+    "synopsis": "O rei George VI busca a ajuda de um excêntrico fonoaudiólogo para superar sua gagueira às vésperas da Segunda Guerra.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=The+Kings+Speech" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=The+Kings+Speech" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/the-kings-speech"
+  },
+  {
+    "id": "2011-the-artist",
+    "title": "O Artista",
+    "originalTitle": "The Artist",
+    "year": 2011,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Comédia", "Drama", "Romance"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=O+Artista&font=playfair-display",
+    "synopsis": "Uma estrela do cinema mudo vê sua carreira declinar com a chegada do som, enquanto uma jovem atriz ascende ao estrelato.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=The+Artist" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=The+Artist" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/the-artist"
+  },
+  {
+    "id": "2012-argo",
+    "title": "Argo",
+    "originalTitle": "Argo",
+    "year": 2012,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama", "Suspense", "Histórico"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Argo&font=playfair-display",
+    "synopsis": "Um agente da CIA arquiteta um resgate disfarçado de produção cinematográfica para tirar diplomatas americanos do Irã.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Argo" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Argo" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/argo"
+  },
+  {
+    "id": "2013-12-years-a-slave",
+    "title": "12 Anos de Escravidão",
+    "originalTitle": "12 Years a Slave",
+    "year": 2013,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama", "Biografia", "Histórico"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=12+Anos+de+Escravidao&font=playfair-display",
+    "synopsis": "Um homem negro livre do norte dos EUA é sequestrado e vendido como escravo no sul antes da Guerra Civil.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=12+Years+a+Slave" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=12+Years+a+Slave" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/12-years-a-slave"
+  },
+  {
+    "id": "2014-birdman",
+    "title": "Birdman ou (A Inesperada Virtude da Ignorância)",
+    "originalTitle": "Birdman",
+    "year": 2014,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Comédia", "Drama"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Birdman&font=playfair-display",
+    "synopsis": "Um ator decadente, famoso por interpretar um super-herói, tenta recuperar a relevância montando uma peça na Broadway.",
+    "streaming": [
+      { "provider": "Disney+", "url": "https://www.disneyplus.com/search?q=Birdman" },
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Birdman" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/birdman"
+  },
+  {
+    "id": "2015-spotlight",
+    "title": "Spotlight - Segredos Revelados",
+    "originalTitle": "Spotlight",
+    "year": 2015,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama", "Biografia"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Spotlight&font=playfair-display",
+    "synopsis": "Uma equipe de jornalistas investigativos do Boston Globe expõe um esquema de abuso encoberto pela Igreja Católica.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Spotlight" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Spotlight" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/spotlight"
+  },
+  {
+    "id": "2016-moonlight",
+    "title": "Moonlight: Sob a Luz do Luar",
+    "originalTitle": "Moonlight",
+    "year": 2016,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Moonlight&font=playfair-display",
+    "synopsis": "Três momentos na vida de Chiron, um jovem negro gay lidando com identidade, sexualidade e pertencimento em Miami.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Moonlight" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Moonlight" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/moonlight"
+  },
+  {
+    "id": "2017-the-shape-of-water",
+    "title": "A Forma da Água",
+    "originalTitle": "The Shape of Water",
+    "year": 2017,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Fantasia", "Drama", "Romance"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=A+Forma+da+Agua&font=playfair-display",
+    "synopsis": "Uma faxineira muda se apaixona por uma misteriosa criatura anfíbia mantida presa em um laboratório governamental secreto.",
+    "streaming": [
+      { "provider": "Disney+", "url": "https://www.disneyplus.com/search?q=A+Forma+da+Agua" },
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=The+Shape+of+Water" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/the-shape-of-water"
+  },
+  {
+    "id": "2018-green-book",
+    "title": "Green Book: O Guia",
+    "originalTitle": "Green Book",
+    "year": 2018,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Comédia", "Drama", "Biografia"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Green+Book&font=playfair-display",
+    "synopsis": "Um segurança ítalo-americano é contratado para dirigir um talentoso pianista negro em turnê pelo sul segregado dos EUA.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Green+Book" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Green+Book" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/green-book"
+  },
+  {
+    "id": "2019-parasite",
+    "title": "Parasita",
+    "originalTitle": "Parasite",
+    "year": 2019,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama", "Suspense", "Comédia"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Parasita&font=playfair-display",
+    "synopsis": "Uma família pobre se infiltra gradualmente na vida de uma família rica, num jogo de classe que escala para o caos.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Parasite" },
+      { "provider": "Globoplay", "url": "https://globoplay.globo.com/busca/?q=Parasita" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/parasite-2019"
+  },
+  {
+    "id": "2020-nomadland",
+    "title": "Nomadland",
+    "originalTitle": "Nomadland",
+    "year": 2020,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Nomadland&font=playfair-display",
+    "synopsis": "Após perder tudo na crise econômica, uma mulher parte pelo oeste americano vivendo em uma van, como nômade moderna.",
+    "streaming": [
+      { "provider": "Disney+", "url": "https://www.disneyplus.com/search?q=Nomadland" },
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Nomadland" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/nomadland"
+  },
+  {
+    "id": "2021-coda",
+    "title": "CODA: No Ritmo do Coração",
+    "originalTitle": "CODA",
+    "year": 2021,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama", "Comédia", "Musical"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=CODA&font=playfair-display",
+    "synopsis": "A única ouvinte de uma família surda descobre seu talento para o canto e precisa escolher entre sonhos e família.",
+    "streaming": [
+      { "provider": "Apple TV+", "url": "https://tv.apple.com/search?term=CODA" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/coda-2021"
+  },
+  {
+    "id": "2022-everything-everywhere-all-at-once",
+    "title": "Tudo em Todo Lugar ao Mesmo Tempo",
+    "originalTitle": "Everything Everywhere All at Once",
+    "year": 2022,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Ficção Científica", "Comédia", "Ação"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Tudo+em+Todo+Lugar&font=playfair-display",
+    "synopsis": "Uma dona de lavanderia sobrecarregada descobre que precisa se conectar com versões alternativas de si mesma em outros universos.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Everything+Everywhere+All+at+Once" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Everything+Everywhere+All+at+Once" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/everything-everywhere-all-at-once"
+  },
+  {
+    "id": "2023-oppenheimer",
+    "title": "Oppenheimer",
+    "originalTitle": "Oppenheimer",
+    "year": 2023,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Drama", "Biografia", "Histórico"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Oppenheimer&font=playfair-display",
+    "synopsis": "A história do físico J. Robert Oppenheimer e seu papel no desenvolvimento da bomba atômica durante a Segunda Guerra.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Oppenheimer" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Oppenheimer" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/oppenheimer-2023"
+  },
+  {
+    "id": "2024-anora",
+    "title": "Anora",
+    "originalTitle": "Anora",
+    "year": 2024,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Comédia", "Drama", "Romance"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Anora&font=playfair-display",
+    "synopsis": "Uma jovem stripper do Brooklyn se casa impulsivamente com o filho de um oligarca russo, desencadeando uma caótica reviravolta em sua vida.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Anora" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=Anora" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/anora"
+  },
+  {
+    "id": "2025-one-battle-after-another",
+    "title": "Uma Batalha Após a Outra",
+    "originalTitle": "One Battle After Another",
+    "year": 2025,
+    "category": "Melhor Filme",
+    "winner": true,
+    "genre": ["Ação", "Comédia", "Drama"],
+    "poster": "https://placehold.co/400x600/0B0B0D/D4AF37?text=Uma+Batalha+Apos+a+Outra&font=playfair-display",
+    "synopsis": "Um ex-revolucionário precisa sair da inatividade para resgatar sua filha quando um inimigo do passado reaparece anos depois.",
+    "streaming": [
+      { "provider": "Prime Video", "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=One+Battle+After+Another" },
+      { "provider": "Apple TV", "url": "https://tv.apple.com/search?term=One+Battle+After+Another" }
+    ],
+    "watchSearchUrl": "https://www.justwatch.com/br/filme/one-battle-after-another"
+  }
+]

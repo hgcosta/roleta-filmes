@@ -1,0 +1,168 @@
+.roulette {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: min(640px, 92vw);
+  height: min(640px, 92vw);
+  margin: 0 auto;
+}
+
+.roulette--empty {
+  border: 2px dashed var(--color-bronze-soft);
+  border-radius: 50%;
+  padding: 32px;
+  text-align: center;
+  color: var(--color-bronze);
+  font-size: 14px;
+}
+
+.roulette__pointer {
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 18px solid transparent;
+  border-right: 18px solid transparent;
+  border-top: 28px solid var(--color-gold-bright);
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.5));
+  z-index: 3;
+  transform-origin: 50% 0%;
+}
+
+.roulette__pointer--active {
+  animation: pointer-tick 90ms linear infinite;
+}
+
+@keyframes pointer-tick {
+  0%,
+  100% {
+    transform: translateX(-50%) rotate(0deg);
+  }
+  50% {
+    transform: translateX(-50%) rotate(-7deg);
+  }
+}
+
+.roulette__rim {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  padding: 10px;
+  background: linear-gradient(155deg, var(--color-gold-bright), var(--color-bronze) 60%, var(--color-gold) 100%);
+  box-shadow:
+    0 0 0 1px rgba(212, 175, 55, 0.4),
+    0 18px 40px -12px rgba(0, 0, 0, 0.7);
+}
+
+.roulette__rim--spinning {
+  animation: rim-glow 900ms ease-in-out infinite;
+}
+
+@keyframes rim-glow {
+  0%,
+  100% {
+    box-shadow:
+      0 0 0 1px rgba(212, 175, 55, 0.4),
+      0 18px 40px -12px rgba(0, 0, 0, 0.7);
+  }
+  50% {
+    box-shadow:
+      0 0 0 1px rgba(212, 175, 55, 0.6),
+      0 18px 40px -12px rgba(0, 0, 0, 0.7),
+      0 0 46px 8px rgba(212, 175, 55, 0.4);
+  }
+}
+
+.roulette__wheel {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: inset 0 0 0 2px rgba(11, 11, 13, 0.6);
+  will-change: transform, filter;
+}
+
+.roulette__wheel--spinning {
+  animation-name: wheel-blur;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+
+/* matches the whirl (0-19%) + glide (19-100%) rotation phases */
+@keyframes wheel-blur {
+  0% {
+    filter: blur(3px);
+  }
+  19% {
+    filter: blur(5px);
+  }
+  32% {
+    filter: blur(3px);
+  }
+  48% {
+    filter: blur(1.6px);
+  }
+  68% {
+    filter: blur(0.7px);
+  }
+  100% {
+    filter: blur(0);
+  }
+}
+
+.roulette__segment {
+  position: absolute;
+  inset: 0;
+  transform-origin: 50% 50%;
+  pointer-events: none;
+}
+
+.roulette__segment span {
+  position: absolute;
+  top: 6%;
+  left: 50%;
+  transform: translateX(-50%);
+  display: inline-block;
+  width: max-content;
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 13px;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  text-align: center;
+  color: var(--color-cream);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9);
+}
+
+.roulette__hub {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 30%;
+  height: 30%;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, var(--color-gold-bright), var(--color-gold) 55%, var(--color-bronze) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow:
+    0 0 0 3px var(--color-onyx),
+    0 0 0 5px rgba(212, 175, 55, 0.5),
+    0 6px 14px rgba(0, 0, 0, 0.6);
+  z-index: 2;
+}
+
+.roulette__hub span {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(11px, 2.6vw, 14px);
+  color: var(--color-onyx);
+  text-align: center;
+  padding: 0 6px;
+}
