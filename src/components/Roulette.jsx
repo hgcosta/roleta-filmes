@@ -11,6 +11,23 @@ const PHASE2_MS = SPIN_MS - PHASE1_MS
 const PHASE2_EASING = 'cubic-bezier(0.16, 1, 0.3, 1)'
 const SEGMENT_COLORS = ['#8b1e2e', '#0b0b0d']
 
+// more segments packed into the same circle need smaller, tighter labels to stay legible.
+// sizes are in cqw (% of the wheel's own rendered width), so they scale down with the
+// wheel itself on small screens instead of only reacting to the segment count.
+const LABEL_SIZE_STEPS = [
+  { max: 8, fontSize: 2.1, tracking: 0.02 },
+  { max: 14, fontSize: 1.74, tracking: 0.02 },
+  { max: 22, fontSize: 1.51, tracking: 0.01 },
+  { max: 34, fontSize: 1.28, tracking: 0 },
+  { max: 50, fontSize: 1.1, tracking: -0.01 },
+  { max: 70, fontSize: 0.93, tracking: -0.01 },
+  { max: Infinity, fontSize: 0.81, tracking: -0.02 },
+]
+
+function labelSizing(count) {
+  return LABEL_SIZE_STEPS.find((step) => count <= step.max) ?? LABEL_SIZE_STEPS.at(-1)
+}
+
 function shuffle(list) {
   return [...list].sort(() => Math.random() - 0.5)
 }
@@ -23,6 +40,7 @@ function Roulette({ pool, spinToken, onResult }) {
   const rotationRef = useRef(0)
 
   const segAngle = 360 / (segments.length || 1)
+  const { fontSize: labelFontSize, tracking: labelTracking } = labelSizing(segments.length)
 
   // keep the idle preview in sync with the current filtered pool
   useEffect(() => {
@@ -118,6 +136,8 @@ function Roulette({ pool, spinToken, onResult }) {
                   ? `transform ${PHASE2_MS}ms ${PHASE2_EASING}`
                   : 'none',
             animationDuration: spinning ? `${SPIN_MS}ms` : undefined,
+            '--roulette-label-size': `${labelFontSize}cqw`,
+            '--roulette-label-tracking': `${labelTracking}em`,
           }}
         >
           {segments.map((m, i) => (
